@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f6f0">
+  <meta name="description" content="КРОМКА — снаряжение для троп, коротких походов и ночёвок. Интерактивный портфолио-магазин.">
+  <title>КРОМКА — снаряжение для походов</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./store.js" defer></script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-mark" viewBox="0 0 34 28"><path fill="currentColor" stroke="none" d="M0 26 13 2l5.3 9.8-4 7.4L13 17l-4.9 9H0Zm15.2 0L23.5 11 32 26h-7.5l-1-1.9-1 1.9h-7.3Z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.7" cy="10.7" r="6.5"/><path d="m16 16 4 4"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.6 9.2c0 4.5-8.6 9.4-8.6 9.4S3.4 13.7 3.4 9.2a4.6 4.6 0 0 1 8.6-2.3 4.6 4.6 0 0 1 8.6 2.3Z"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 7h14l1 13H4L5 7Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 5h12v11H2zM14 9h4l4 4v3h-8z"/><circle cx="6.7" cy="17" r="2" fill="var(--icon-bg, #f6f6f0)"/><circle cx="17.8" cy="17" r="2" fill="var(--icon-bg, #f6f6f0)"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z M4 7.5l8 4.5 8-4.5 M12 12v9 M8 5.3l8 4.5"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.7 8.3-2 5.4-5.4 2 2-5.4 5.4-2Z"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  </svg>
+  <a class="skip-link" href="#catalog">К каталогу</a>
+
+  <header id="top">
+    <div class="announcement">До пункта выдачи бесплатно от 10&nbsp;000&nbsp;₽</div>
+    <div class="header-inner shell">
+      <button class="icon-button menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="navigation"><svg><use href="#i-menu"/></svg></button>
+      <a class="wordmark" href="#top" aria-label="Кромка, на главную"><svg aria-hidden="true"><use href="#i-mark"/></svg><span>КРОМКА</span></a>
+      <nav id="navigation" class="navigation" aria-label="Основная навигация">
+        <a href="#catalog" data-catalog-link>Каталог</a><a href="#routes">Подборки</a><a href="#about">О магазине</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" type="button" data-action="search" aria-label="Поиск"><svg><use href="#i-search"/></svg></button>
+        <button class="icon-button saved-header" type="button" data-action="saved" aria-label="Избранное" aria-pressed="false"><svg><use href="#i-heart"/></svg><span id="saved-dot" hidden></span></button>
+        <button class="bag-button" type="button" data-action="cart" aria-label="Корзина, 0 товаров"><svg><use href="#i-bag"/></svg><span id="bag-count">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <img class="hero-image" src="./assets/ridge.webp" width="1859" height="846" alt="" fetchpriority="high">
+        <div class="hero-text">
+          <p class="hero-kicker"><svg aria-hidden="true"><use href="#i-compass"/></svg> Снаряжение для походов</p>
+          <h1 id="hero-title">За линией<br>города.</h1>
+          <p class="hero-description">Для тех, кто выбирает тропу. Соберите рюкзак на день, выходные или первую ночёвку.</p>
+          <a class="button primary" href="#catalog" data-catalog-link>Смотреть каталог</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="perks shell" aria-label="Условия магазина">
+      <a href="#delivery-info"><svg aria-hidden="true"><use href="#i-truck"/></svg><span>Доставка по России</span></a>
+      <a href="#return-info"><svg aria-hidden="true"><use href="#i-box"/></svg><span>30 дней на возврат</span></a>
+      <a href="#routes"><svg aria-hidden="true"><use href="#i-compass"/></svg><span>Подборки по маршрутам</span></a>
+    </div>
+
+    <section class="catalog shell" id="catalog" aria-labelledby="catalog-title">
+      <div class="section-top">
+        <div><h2 id="catalog-title" tabindex="-1">Снаряжение</h2><p id="catalog-count" role="status">8 товаров</p></div>
+        <label class="sort-wrap"><span class="sr-only">Сортировка</span>
+          <select id="sort"><option value="featured">По рекомендации</option><option value="price-up">Сначала дешевле</option><option value="price-down">Сначала дороже</option><option value="name">По названию</option></select><svg aria-hidden="true"><use href="#i-chevron"/></svg>
+        </label>
+      </div>
+      <div id="filters" class="filters" role="group" aria-label="Категория товаров">
+        <button type="button" data-category="all" aria-pressed="true">Все товары</button>
+        <button type="button" data-category="packs" aria-pressed="false">Рюкзаки</button>
+        <button type="button" data-category="clothes" aria-pressed="false">Одежда</button>
+        <button type="button" data-category="shoes" aria-pressed="false">Обувь</button>
+        <button type="button" data-category="gear" aria-pressed="false">Снаряжение</button>
+        <button type="button" data-category="camp" aria-pressed="false">Кемпинг</button>
+      </div>
+      <div id="view-notice" class="view-notice" hidden><span id="view-label"></span><button class="text-button" type="button" data-action="reset">Сбросить</button></div>
+      <div id="products" class="products"></div>
+      <noscript><p>Включите JavaScript, чтобы открыть каталог и корзину.</p></noscript>
+    </section>
+
+    <section class="routes shell" id="routes" aria-labelledby="routes-title">
+      <h2 id="routes-title">Куда идём?</h2>
+      <div class="route-grid">
+        <article class="route route-day"><p>Дневной маршрут</p><h3>На тропу<br>до заката</h3><p>Компактный рюкзак, лёгкая куртка и всё для привала.</p><a class="button outline" href="?route=day#catalog" data-route="day">Смотреть подборку</a></article>
+        <article class="route route-night"><p>Поход с ночёвкой</p><h3>Утро<br>в горах</h3><p>Палатка, тёплый слой и запас места в рюкзаке.</p><a class="button outline" href="?route=night#catalog" data-route="night">Смотреть подборку</a></article>
+      </div>
+    </section>
+
+    <section class="about shell" id="about" aria-labelledby="about-title">
+      <div><h2 id="about-title">О Кромке</h2><p>Мы собрали вещи для коротких походов и первых ночёвок. У каждой модели в каталоге есть параметры, по которым её легко сравнить с остальным снаряжением.</p></div>
+      <div class="faq">
+        <details id="delivery-info"><summary>Доставка<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>В демо можно выбрать пункт выдачи или курьера. Пункт выдачи стоит 390&nbsp;₽, а при сумме от 10&nbsp;000&nbsp;₽ он бесплатный. Курьер стоит 690&nbsp;₽.</p></details>
+        <details id="return-info"><summary>Возврат<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Для этого концепта мы предусмотрели 30 дней на возврат вещей с сохранёнными бирками и товарным видом.</p></details>
+        <details><summary>Как примерить размер?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Откройте карточку куртки или ботинок. Рядом с выбором размера есть подсказка с замерами или длиной стопы.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-inner"><a class="wordmark" href="#top" aria-label="Кромка, на главную"><svg aria-hidden="true"><use href="#i-mark"/></svg><span>КРОМКА</span></a><nav aria-label="Навигация в подвале"><a href="#catalog" data-catalog-link>Каталог</a><a href="#routes">Подборки</a><a href="#about">О магазине</a></nav><p>Портфолио-проект · Демо-магазин</p></div>
+  </footer>
+
+  <dialog id="search-dialog" class="modal search-dialog" aria-labelledby="search-title">
+    <div class="modal-heading"><h2 id="search-title">Поиск по каталогу</h2><button class="icon-button close-button" type="button" data-action="close" aria-label="Закрыть поиск"><svg><use href="#i-close"/></svg></button></div>
+    <form id="search-form" class="search-form" role="search"><label class="sr-only" for="search-input">Название или тип товара</label><input id="search-input" type="search" name="q" placeholder="Например, рюкзак…" maxlength="80" required autocomplete="off"><button class="button dark" type="submit">Найти</button></form>
+    <div id="search-suggestions" class="search-suggestions" aria-label="Быстрые результаты"></div>
+  </dialog>
+  <dialog id="product-dialog" class="modal product-dialog" aria-labelledby="product-title"></dialog>
+  <dialog id="cart-dialog" class="modal cart-dialog" aria-labelledby="cart-title"></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
